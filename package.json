@@ -1,12 +1,12 @@
 {
-  "name": "@fiveohhwon/workflows-mcp",
+  "name": "@iflow-mcp/fiveohhwon_workflows-mcp",
   "version": "0.3.3",
   "description": "A Model Context Protocol (MCP) implementation for workflow management and automation.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "workflows-mcp": "dist/index.js"
+    "iflow-mcp-fiveohhwon-workflows-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
